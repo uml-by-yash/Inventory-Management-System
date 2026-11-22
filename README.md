@@ -191,7 +191,3 @@ Replace `YOUR_SERVER_NAME` with your SQL Server instance name and `InventoryDB` 
 **Yash Patel**
 
 GitHub: [uml-by-yash](https://github.com/uml-by-yash)
-
----
-
-⭐ If you find this project interesting, feel free to explore the repository!
